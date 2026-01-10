@@ -1,0 +1,343 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 40px;
+  background: #1a1a1a;
+  border-bottom: 1px solid #2a2a2a;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.logoicon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.helplink {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.helpicon {
+  width: 26px;
+  height: 26px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.maincontent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.loginarea {
+  flex: 1;
+  background: #000;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 50px 20px 300px;
+}
+
+.loginarea::-webkit-scrollbar {
+  width: 6px;
+}
+
+.loginarea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.loginarea::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+
+.loginbox {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heading {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.subtext {
+  font-size: 16px;
+  color: #999;
+  text-align: center;
+  margin-bottom: 45px;
+  line-height: 1.6;
+}
+
+.loginoptions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.optionbtn {
+  width: 100%;
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 4px;
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.optionbtn:hover {
+  background: #252525;
+}
+
+.btnicon {
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.btniconimg {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.fbicon {
+  color: #1877f2;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.bottomsection {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #1a1a1a;
+  border-top: 1px solid #2a2a2a;
+  padding: 40px 40px 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  z-index: 10;
+  min-height: 35vh;
+}
+
+.terms {
+  font-size: 13px;
+  color: #777;
+  text-align: center;
+  line-height: 1.7;
+  max-width: 500px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #2a2a2a;
+  width: 100%;
+}
+
+.termslink {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.termslink:hover {
+  text-decoration: underline;
+}
+
+.signup {
+  text-align: center;
+  font-size: 16px;
+  color: #999;
+}
+
+.signuplink {
+  color: #fe2c55;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 6px;
+}
+
+.signuplink:hover {
+  text-decoration: underline;
+}
+
+.bottomrow {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.language {
+  background: transparent;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 12px 18px;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.copyright {
+  font-size: 13px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  body {
+    overflow-y: auto;
+    overflow-x: hidden;
+    height: auto;
+  }
+
+  .topbar {
+    padding: 18px 20px;
+    position: sticky;
+    top: 0;
+  }
+
+  .logo {
+    font-size: 26px;
+  }
+
+  .logoicon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .helplink {
+    font-size: 15px;
+  }
+
+  .maincontent {
+    overflow: visible;
+  }
+
+  .loginarea {
+    overflow: visible;
+    padding: 30px 20px 20px;
+  }
+
+  .heading {
+    font-size: 30px;
+  }
+
+  .subtext {
+    font-size: 15px;
+  }
+
+  .optionbtn {
+    padding: 16px 18px;
+    font-size: 15px;
+  }
+
+  .bottomsection {
+    position: static;
+    padding: 25px 20px;
+  }
+
+  .bottomrow {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .language {
+    width: 100%;
+    text-align: center;
+  }
+
+  .copyright {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .topbar {
+    padding: 15px 15px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .logoicon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .helplink span {
+    display: none;
+  }
+
+  .heading {
+    font-size: 26px;
+  }
+
+  .subtext {
+    font-size: 14px;
+    margin-bottom: 30px;
+  }
+
+  .loginoptions {
+    gap: 12px;
+  }
+
+  .bottomsection {
+    padding: 20px 15px;
+  }
+}

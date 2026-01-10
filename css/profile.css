@@ -1,0 +1,542 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  background: #000;
+  color: #fff;
+  overflow: hidden;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+
+.leftmenu {
+  width: 25vw;
+  min-width: 280px;
+  max-width: 420px;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  z-index: 100;
+}
+
+.menutop {
+  padding: 20px;
+}
+
+.brandlogo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.logoimg {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.searcharea {
+  background: #16181a;
+  border-radius: 20px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.searchicon {
+  font-size: 18px;
+  color: #888;
+}
+
+.searchbox {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 14px;
+  width: 100%;
+}
+
+.searchbox::placeholder {
+  color: #888;
+}
+
+.menuitems {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 0;
+}
+
+.menuitems::-webkit-scrollbar {
+  width: 6px;
+}
+
+.menuitems::-webkit-scrollbar-thumb {
+  background: #2f2f2f;
+  border-radius: 3px;
+}
+
+.menulink {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 20px;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.menulink:hover {
+  background: #1f1f1f;
+}
+
+.menulink.active {
+  color: #fe2c55;
+  font-weight: 600;
+}
+
+.menuicon {
+  font-size: 26px;
+  width: 32px;
+  text-align: center;
+}
+
+.followsection {
+  padding: 20px;
+  border-top: 1px solid #2f2f2f;
+  margin-top: 10px;
+}
+
+.sectionhead {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.sectioninfo {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.5;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #2f2f2f;
+}
+
+.bottomlinks {
+  padding: 20px;
+}
+
+.linkitem {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+
+.profilepage {
+  margin-left: 25vw;
+  flex: 1;
+  background: #000;
+  overflow-y: auto;
+  height: 100vh;
+  padding-right: 20px;
+}
+
+.profilepage::-webkit-scrollbar {
+  width: 8px;
+}
+
+.profilepage::-webkit-scrollbar-thumb {
+  background: #2f2f2f;
+  border-radius: 4px;
+}
+
+.topcontrols {
+  position: fixed;
+  right: 20px;
+  top: 20px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  background: #1f1f1f;
+  border-radius: 25px;
+  padding: 5px;
+  gap: 0;
+}
+
+.topbtn {
+  padding: 8px 15px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid #333;
+}
+
+.topbtn:last-child {
+  border-right: none;
+  padding: 3px;
+}
+
+.userphoto {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  cursor: pointer;
+}
+
+.userphotoimgtop {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profilecontent {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.profileheader {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.profilepic {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  flex-shrink: 0;
+}
+
+.profilepicimg {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profileinfo {
+  flex: 1;
+}
+
+.usernames {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.displayname {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.username {
+  font-size: 20px;
+  color: #999;
+}
+
+.actionbuttons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.actionbtn {
+  padding: 12px 28px;
+  border-radius: 4px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.editbtn {
+  background: #fe2c55;
+  color: #fff;
+}
+
+.editbtn:hover {
+  background: #e02649;
+}
+
+.promotebtn {
+  background: #1f1f1f;
+  color: #fff;
+}
+
+.promotebtn:hover {
+  background: #2a2a2a;
+}
+
+.iconbtn {
+  width: 45px;
+  height: 45px;
+  background: #1f1f1f;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stats {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 15px;
+}
+
+.statitem {
+  font-size: 17px;
+  color: #fff;
+}
+
+.statnum {
+  font-weight: 700;
+  margin-right: 5px;
+}
+
+.statlabel {
+  color: #999;
+}
+
+.bio {
+  font-size: 16px;
+  color: #999;
+}
+
+.profiletabs {
+  border-bottom: 1px solid #2f2f2f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.tableft {
+  display: flex;
+  gap: 40px;
+}
+
+.tab {
+  padding: 15px 0;
+  font-size: 18px;
+  color: #999;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tab.active {
+  color: #fff;
+}
+
+.tab.active::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #fff;
+}
+
+.tabright {
+  display: flex;
+  background: #1f1f1f;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.filterbtn {
+  padding: 8px 16px;
+  background: transparent;
+  border: none;
+  border-right: 1px solid #333;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.filterbtn:last-child {
+  border-right: none;
+}
+
+.filterbtn.active {
+  background: #fe2c55;
+}
+
+.videogrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.videoitem {
+  aspect-ratio: 9/16;
+  background: #1a1a1a;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.videothumbnail {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.videooverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 10px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  color: #fff;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.emptystate {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.emptygrid {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 30px;
+  background: #1f1f1f;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gridicon {
+  font-size: 50px;
+  color: #666;
+}
+
+.emptyheading {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.emptytext {
+  font-size: 16px;
+  color: #999;
+}
+
+@media (max-width: 768px) {
+  .leftmenu {
+    display: none;
+  }
+
+  .topcontrols {
+    display: none;
+  }
+
+  .profilepage {
+    margin-left: 0;
+    padding-right: 0;
+  }
+
+  .profilecontent {
+    padding: 20px 15px;
+  }
+
+  .profileheader {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .usernames {
+    justify-content: center;
+  }
+
+  .profilepic {
+    width: 120px;
+    height: 120px;
+  }
+
+  .displayname {
+    font-size: 24px;
+  }
+
+  .username {
+    font-size: 16px;
+  }
+
+  .actionbuttons {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .stats {
+    justify-content: center;
+  }
+
+  .profiletabs {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .tabright {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .videogrid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+  }
+}
